@@ -6,3 +6,15 @@ O Salve Patinhas é um projeto que visa dar apoio, por meio de uma solução tec
 # Versionamento local do Monorepo
 
 Caso queira puxar apenas uma das pasta, por exemplo ./frontend você pode utilizar os comandos a seguir:
+
+````bash
+
+git remote add origin <URL_PROJETO_GITHUB>
+
+git sparse-checkout init --cone
+
+git sparse-checkout set backend # ou o folder específico, exemplo: frontend
+
+git pull origin develop #branch
+
+```
