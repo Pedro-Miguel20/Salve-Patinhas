@@ -1,9 +1,7 @@
 [project]
 name = "backend"
 version = "0.1.0"
-requires-python = ">=3.14"
+requires-python = ">=3.13"
 dependencies = [
-    "django>=6.1.1",
-    "djangorestframework>=3.18.1",
-    "drf-spectacular[sidecar]>=0.30.0",
+    "fastapi[standard]>=0.143.1",
 ]
