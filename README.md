@@ -9,7 +9,7 @@ Caso queira puxar apenas uma das pasta, por exemplo ./frontend você pode utiliz
 
 ```bash
 
-git clone git clone https://github.com/Pedro-Miguel20/Salve-Patinhas salve-patinhas
+git clone https://github.com/Pedro-Miguel20/Salve-Patinhas salve-patinhas
 
 cd salve-patinhas
 
