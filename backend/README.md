@@ -52,7 +52,7 @@ uv sync
 ### 4. Iniciar o servidor
 
 ```bash
-uv run manage.py runserver
+uv run fastapi dev
 ```
 
 Por padrão, o servidor de desenvolvimento estará disponível em http://127.0.0.1:8000/.
