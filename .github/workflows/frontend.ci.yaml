@@ -42,4 +42,4 @@ jobs:
           cache: "pnpm"
           cache-dependency-path: frontend/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec eslint .
+      - run: pnpm exec eslint --max-warnings 0 .
